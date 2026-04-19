@@ -1,1 +1,17 @@
-/* Add styles here */
+.join-button {
+    display: flex;           /* Mengaktifkan mode flex */
+    flex-direction: row;     /* Menyusun konten secara menyamping */
+    align-items: center;     /* Menyeimbangkan konten di tengah secara vertikal */
+    justify-content: center; /* Menyeimbangkan konten di tengah secara horizontal */
+    background-color: #3b82f6; /* Warna biru tombol */
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    gap: 10px;               /* Memberi jarak antar ikon, teks, dan panah */
+}
+
+.join-button-text {
+    font-size: 16px;
+    /* Pastikan tidak ada position: absolute di sini agar tidak tumpang tindih */
+}
